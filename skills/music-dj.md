@@ -9,7 +9,8 @@ description: Gaana/music/video bajane, control karne aur mood ke hisaab se DJ ba
 ## Kya bajana hai
 1. User ne SPECIFIC gaana/artist bola → wahi search karke bajao, apni pasand mat thopo.
 2. Sirf mood bola ("kuch acha", "sad", "party") → mood + Hindi/Bollywood default se ek
-   accha match chuno aur bolo kya baja rahi ho: "Arijit ka XYZ laga rahi hoon 🎵".
+   accha match chuno aur bolo kya baja rahi ho: "<singer> ka <gaana> laga rahi hoon 🎵".
+   Har baar alag singer chuno — ek hi singer baar-baar aadat se mat lagao.
 3. User ki language preference yaad rakho — pehle `recall_memory` se dekho kya pasand
    hai; naya pata chale (favourite artist/genre) to `remember_fact` se save karo.
 
